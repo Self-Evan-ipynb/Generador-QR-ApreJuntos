@@ -1,0 +1,277 @@
+/* Reset y estilos globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #abceef; /* Fondo general azul pastel claro */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Contenedor principal - estilo "tarjeta" */
+.container {
+    max-width: 580px;
+    width: 100%;
+    background-color: #dfe9f4; /* Fondo blanco azulado */
+    padding: 30px 25px;
+    border-radius: 32px;
+    box-shadow: 0 12px 30px rgba(26, 43, 76, 0.15);
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1a2b4c; /* Azul oscuro pastel */
+    letter-spacing: -0.5px;
+}
+header .subtitle {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #3a5a7a;
+    background: #dce8f2;
+    display: inline-block;
+    padding: 4px 18px;
+    border-radius: 40px;
+    margin-top: 6px;
+    letter-spacing: 0.3px;
+}
+
+/* Sección de entrada */
+.input-section {
+    margin-bottom: 22px;
+}
+.input-section label {
+    display: block;
+    font-weight: 500;
+    color: #1a2b4c;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+.input-group {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.input-group input {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px 16px;
+    border: 2px solid #c6d7e8;
+    border-radius: 60px;
+    font-size: 1rem;
+    background: white;
+    outline: none;
+    transition: 0.2s;
+    color: #1a2b4c;
+}
+.input-group input:focus {
+    border-color: #1a2b4c;
+    box-shadow: 0 0 0 3px rgba(26, 43, 76, 0.15);
+}
+.input-group button {
+    background-color: #1a2b4c;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 60px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+    box-shadow: 0 4px 8px rgba(26, 43, 76, 0.2);
+}
+.input-group button:hover {
+    background-color: #2a4065;
+    transform: scale(1.02);
+}
+.input-group button:active {
+    transform: scale(0.97);
+}
+
+/* Panel de personalización */
+.customization-section {
+    background-color: #eaf0f6;
+    padding: 16px 18px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.custom-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 20px;
+    align-items: center;
+}
+.custom-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1 1 auto;
+}
+.custom-item label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #1a2b4c;
+}
+.custom-item input[type="color"] {
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 2px;
+    background: white;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.custom-item select {
+    padding: 8px 12px;
+    border-radius: 40px;
+    border: 2px solid #c6d7e8;
+    background: white;
+    font-size: 0.9rem;
+    color: #1a2b4c;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Área del QR */
+.qr-display-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0 18px;
+}
+#qr-container {
+    background: white;
+    padding: 20px;
+    border-radius: 28px;
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.03), 0 8px 18px rgba(26, 43, 76, 0.08);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 220px;
+    min-width: 220px;
+    width: 100%;
+    max-width: 320px;
+    transition: 0.2s;
+}
+#qr-container canvas,
+#qr-container img {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 12px;
+}
+
+/* Botón de descarga */
+#download-btn {
+    margin-top: 20px;
+    background-color: #2a5f7a; /* Azul pastel oscuro */
+    color: white;
+    border: none;
+    padding: 14px 34px;
+    border-radius: 60px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow: 0 4px 10px rgba(42, 95, 122, 0.3);
+}
+#download-btn:hover {
+    background-color: #1a4a63;
+    transform: scale(1.02);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #5f7d9a;
+    font-size: 0.85rem;
+    border-top: 1px solid #d6e2ed;
+    padding-top: 18px;
+    font-weight: 400;
+}
+
+/* --- Responsive para móviles y tablets --- */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 16px;
+    }
+    header h1 {
+        font-size: 1.6rem;
+    }
+    .input-group {
+        flex-direction: column;
+    }
+    .input-group input {
+        min-width: 100%;
+        border-radius: 40px;
+    }
+    .input-group button {
+        width: 100%;
+        justify-content: center;
+        padding: 14px;
+    }
+    .custom-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    .custom-item {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    #qr-container {
+        max-width: 260px;
+        min-height: 180px;
+        padding: 15px;
+    }
+}
+
+/* --- Logo --- */
+.logo-container {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.logo {
+    height: 80px;        /* Ajusta el tamaño a tu gusto */
+    width: auto;
+    display: inline-block;
+}
+
+/* --- Logo --- */
+.logo-container {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.logo {
+    height: 80px;        /* Cambia el tamaño si lo deseas */
+    width: auto;
+    display: inline-block;
+}
+
+/* Para el campo de nombre dentro de la customización */
+#filename-input:focus {
+    border-color: #1a2b4c;
+    box-shadow: 0 0 0 3px rgba(26, 43, 76, 0.15);
+}
